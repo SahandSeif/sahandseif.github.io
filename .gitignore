@@ -1,0 +1,8 @@
+# Original full-size photo: the site uses the cropped copy in assets/
+Sahand Seifnashri.jpg
+.DS_Store
+.claude/
+# Local copy of the first draft, for reference only
+first-version/
+# Local preview server and in-page editor: tooling, not part of the site
+editor/
